@@ -2,6 +2,8 @@
 Welcome to the frankboller.github.io wiki!
 
 ## guides
-- [guides: github](https://guides.github.com/)
-- [guides: mastering-markdown](https://guides.github.com/features/mastering-markdown/)
+- [github](https://guides.github.com/)
+- [mastering-markdown](https://guides.github.com/features/mastering-markdown/)
+    - [emoji-cheat-sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
+
 
